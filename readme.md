@@ -1,33 +1,33 @@
 # Do Something | Self Motivation Landing Page
 
-[🔗 Live Demo](https://avijitbwas.github.io/do-something)
+[Live Demo](https://avijitbwas.github.io/do-something)
 
-**Do Something** is a fully responsive self-motivation landing page designed using pure **HTML and CSS**. It shares a personal story of past failures, new plans, and the importance of maintaining a positive mindset aiming to inspire and uplift others through clean visuals and powerful content.
-
----
-
-## ✨ Features
-
-- ✅ Fully responsive for all devices
-- ✅ Banner section with motivational message
-- ✅ Personal story about past failures
-- ✅ Actionable plans for the future
-- ✅ Positive mindset highlight
-- ✅ Clean and minimalistic layout
-- ✅ Semantic HTML and modern CSS practices
+**Do Something** is a fully responsive self-motivation landing page designed using pure **HTML and CSS**. It shares a personal story of past failures, new plans, and the importance of maintaining a positive mindset, aiming to inspire and uplift others through clean visuals and powerful content.
 
 ---
 
-## 🛠️ Tech Stack
+## Features
+
+- Fully responsive for all devices
+- Banner section with motivational message
+- Personal story about past failures
+- Actionable plans for the future
+- Positive mindset highlight
+- Clean and minimalistic layout
+- Semantic HTML and modern CSS practices
+
+---
+
+## Tech Stack
 
 | Technology | Role                     |
 |------------|--------------------------|
-| HTML5      | Structure & content       |
+| HTML5      | Structure & content      |
 | CSS3       | Styling & responsiveness |
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 do-something/
@@ -42,38 +42,50 @@ do-something/
 └── README.md               # Project documentation
 ```
 
-## 📸 Screenshots
+---
 
-### 🖼️ Banner Section
+## Screenshots
+
+### Banner Section
+
 ![Banner](./preview/hero.png)
 
+### Mindset
 
-### 🖼️ Mindset
-![Plans](./preview/mindset.png)
+![Mindset](./preview/mindset.png)
 
-### 🖼️ Full Preview
+### Full Preview
+
 ![Preview](./preview/preview.png)
 
 ---
 
-## 🚀 Run Locally
+## Run Locally
 
 To run this project on your machine:
 
-```bash
-git clone https://github.com/avijitbwas/do-something.git
-cd do-something
- ```
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/avijitbwas/do-something.git
+   cd do-something
+   ```
+2. **Open the project**
 
-🌐 Deployment
+   Open `index.html` in your browser.
+
+---
+
+## Deployment
+
 This project is deployed using GitHub Pages.
 
-Deploy in 3 steps:
-Push the project to GitHub
+### Deploy in 3 steps:
 
-Go to Settings > Pages
+1. Push the project to GitHub
+2. Go to **Settings > Pages**
+3. Select branch `main` and folder `/ (root)`, then click **Save**
 
-Select branch: main and folder: / (root) — then click Save
+---
 
 # 👤 Author
 
@@ -82,7 +94,7 @@ Select branch: main and folder: / (root) — then click Save
 ## :mailbox: Reach me out
 
 <p align="left">
-<a href="avijit0ae@gmail.com" target="_blank">
+<a href="mailto:avijit0ae@gmail.com" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
 </a>
 <a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
